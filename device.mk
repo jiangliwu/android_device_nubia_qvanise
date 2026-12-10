@@ -22,6 +22,12 @@ PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/rootdir/etc/init.qvanise.display.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qvanise.display.rc \
     frameworks/native/data/etc/tablet_core_hardware.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/tablet_core_hardware.xml
 
+# Overlays
+PRODUCT_PACKAGES += \
+    FrameworksResQvanise \
+    SettingsProviderResQvanise \
+    SystemUIResQvanise
+
 # Soong
 PRODUCT_SOONG_NAMESPACES += \
     $(DEVICE_PATH)
